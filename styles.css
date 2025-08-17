@@ -1,0 +1,186 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #f7f7f7, #ffffff);
+    margin: 0;
+    transition: background 0.5s;
+}
+
+.container {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin-bottom: 1.5rem;
+    color: #333;
+    font-size: 2rem;
+    transition: color 0.3s;
+}
+
+h1:hover {
+    color: #007bff;
+}
+
+label {
+    display: block;
+    margin: 0.5rem 0;
+    color: #555;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+label:hover {
+    color: #007bff;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+button {
+    width: 100%;
+    padding: 0.75rem;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    margin: 0.5rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 1rem;
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    button, .btn {
+        padding: 0.5rem;
+        font-size: 0.875rem;
+    }
+
+    label {
+        font-size: 0.875rem;
+    }
+}
+
+/* Additional Styles for Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form input[type="text"], form input[type="password"], form input[type="email"], form select, form textarea {
+    margin-bottom: 1rem;
+}
+
+form button {
+    margin-top: 1rem;
+}
+
+/* Styles for Interactive Elements */
+input[type="radio"], input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+.vote-option {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.vote-option label {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Results Page */
+#resultsContainer {
+    margin-top: 2rem;
+}
+
+.result {
+    background: #f1f1f1;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.result span {
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.container {
+    animation: fadeIn 1s ease-in-out;
+}
